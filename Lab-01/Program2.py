@@ -1,0 +1,7 @@
+name = input("Enter name:")
+enrNo = input("Enter Enrollment No:")
+sem = input("Enter Semester:")
+print()
+print(f"{'Name':<20}{name}")
+print(f"{'Enrollment No':<20}{enrNo}")
+print(f"{'Semester':<20}{sem}")

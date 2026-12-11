@@ -1,0 +1,6 @@
+n1 = int(input("Enter n1:"))
+n2 = int(input("Enter n2:"))
+print(f"{'add':<20}",n1+n2)
+print(f"{'substraction':<20}",n1-n2)
+print(f"{'multiplication':<20}",n1*n2)
+print(f"{'division':<20}",n1/n2)
